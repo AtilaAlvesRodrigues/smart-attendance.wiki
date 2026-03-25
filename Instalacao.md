@@ -23,6 +23,10 @@ git checkout PHP
 
 ### 2. Instalar dependências PHP
 ```bash
+composer update 
+```
+
+```bash
 composer install
 ```
 
