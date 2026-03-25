@@ -61,9 +61,5 @@ O **Smart Attendance** é um sistema web que substitui listas de chamada manuais
 
 *Última atualização: Março 2026*
 ```
-
----
-
-No campo **Edit message** troque para algo como:
+Encryptografia nos valores do Banco de Dados, e novas regras de seguranças 
 ```
-Adiciona página inicial da Wiki
