@@ -1,5 +1,4 @@
-# 📋 Smart Attendance — Wiki
-
+# 📋 Smart Attendance 
 > Sistema web de controle de presença inteligente, desenvolvido com PHP/Laravel como Projeto Integrador.
 
 ---
