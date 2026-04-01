@@ -23,6 +23,17 @@ O **Smart Attendance** é um sistema web que substitui listas de chamada manuais
 **Stack:** PHP · Laravel · MySQL · Blade · Livewire
 
 ---
+## 👤 Alunos
+
+| Aluno | Função |
+|---|---|
+| **João Vitor Leonardi Nascimento** | Product Owner |
+| **Atila Alves Rodrigues** | SM (Dev Team) Front/Back |
+| **Alex Hirth Bastos** | Equipe de Teste, QA (testador de software de Quality Assurance) |
+| **Matheus de Sousa Evangelista** | Equipe de Teste |
+| **Pedro Cavalcanti** | Analista de Negocios |
+
+---
 
 ## 👤 Tipos de Usuário
 
