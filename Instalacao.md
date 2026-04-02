@@ -93,7 +93,7 @@ ipconfig   # Windows — anote o "IPv4 Address"
 php artisan serve --host=0.0.0.0 --port=8000
 
 # Acesse pelo IP (não por localhost)
-http://192.168.x.x:8000
+http://123.456.x.x:8000
 ```
 
 > O professor deve acessar pelo IP para que a URL gerada no QR seja acessível pelos alunos.
