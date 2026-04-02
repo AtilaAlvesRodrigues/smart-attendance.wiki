@@ -1,5 +1,6 @@
-# 📋 Smart Attendance 
-> Sistema web de controle de presença inteligente, desenvolvido com PHP/Laravel como Projeto Integrador.
+# 📋 Smart Attendance
+> Sistema web de controle de presença inteligente — rápido, preciso e seguro.
+> Desenvolvido como **Projeto Integrador** com PHP/Laravel.
 
 ---
 
@@ -12,45 +13,50 @@
 | [🔐 Segurança](Seguranca) | Camadas de proteção implementadas |
 | [📁 Estrutura](Estrutura) | Organização de pastas e arquivos |
 | [🗄️ Banco de Dados](Banco-de-Dados) | Diagrama e descrição das tabelas |
+| [📄 Documentação](Documentacao) | Relatórios e documentos técnicos |
 
 ---
 
 ## 📌 Sobre o Projeto
 
-O **Smart Attendance** é um sistema web que substitui listas de chamada manuais por um processo digital rápido e preciso. Desenvolvido como Projeto Integrador com foco em segurança e boas práticas.
+O **Smart Attendance** substitui listas de chamada manuais por um processo digital ágil e seguro. Professores geram um **QR Code dinâmico** em sala; alunos escaneiam com o celular e a presença é registrada automaticamente em menos de 3 segundos.
 
-**Stack:** PHP · Laravel · MySQL · Blade · Livewire
+**Stack:** PHP 8.2+ · Laravel 12 · PostgreSQL 17 · Blade · TailwindCSS
 
 ---
-## 👤 Alunos
+
+## 👤 Equipe
 
 | Aluno | Função |
 |---|---|
 | **João Vitor Leonardi Nascimento** | Product Owner |
-| **Atila Alves Rodrigues** | SM (Dev Team) Front/Back |
-| **Alex Hirth Bastos** | Equipe de Teste, QA (testador de software de Quality Assurance) |
-| **Matheus de Sousa Evangelista** | Equipe de Teste |
-| **Pedro Cavalcanti** | Analista de Negocios |
+| **Atila Alves Rodrigues** | Scrum Master · Dev (Front/Back) |
+| **Alex Hirth Bastos** | QA — Equipe de Testes |
+| **Matheus de Sousa Evangelista** | QA — Equipe de Testes |
+| **Pedro Cavalcanti** | Analista de Negócios |
 
 ---
 
 ## 👤 Tipos de Usuário
 
-| Perfil | Acesso |
-|---|---|
-| **Aluno** | Visualiza presenças e notas |
-| **Professor** | Gerencia chamadas e notas |
-| **Master** | Painel administrativo completo |
+| Perfil | Guard | Acesso |
+|---|---|---|
+| 🎓 **Aluno** | `auth:alunos` | Visualiza presenças, frequência e notas por matéria |
+| 👨‍🏫 **Professor** | `auth:professores` | Gera QR Code, monitora chamadas, lança notas e gerencia eventos |
+| 🛠️ **Master** | `auth:masters` | Painel administrativo completo — cadastra usuários e matérias, aprova solicitações |
 
 ---
 
 ## 🔐 Segurança (resumo)
 
-- 🔒 Criptografia **AES-256** em todos os dados pessoais
-- 👥 Autenticação **Multi-Guard** por perfil
-- 🚦 **Rate Limiting** contra força bruta
-- 🛡️ **Headers HTTP** de segurança
-- 🔑 **CSRF** em todos os formulários
+- 🔒 Criptografia **AES-256** nos campos PII (e-mail, CPF, RA, remember_token)
+- 🔍 **Blind Index SHA-256** para buscas seguras em campos cifrados
+- 👥 Autenticação **Multi-Guard** isolada por perfil (alunos / professores / masters)
+- 🚦 **Rate Limiting** contra força bruta em login e recuperação de senha
+- 🤖 **Honeypot** anti-bot no check-in público de eventos
+- 🛡️ **Security Headers HTTP** em todas as respostas (CSP, X-Frame-Options, Permissions-Policy)
+- 🔑 **CSRF** em todos os formulários e requisições AJAX
+- 🗑️ **Soft Deletes** — dados nunca são apagados fisicamente (audit trail / LGPD)
 
 → Veja o [relatório completo de segurança](Seguranca)
 
@@ -60,16 +66,17 @@ O **Smart Attendance** é um sistema web que substitui listas de chamada manuais
 
 | Módulo | Status |
 |---|---|
-| Autenticação | ✅ Concluído |
-| Controle de Presença | ✅ Concluído |
+| Autenticação Multi-Guard | ✅ Concluído |
+| Controle de Presença (QR Code) | ✅ Concluído |
 | Gerenciamento de Notas | ✅ Concluído |
-| Painel Master | 🚧 Em progresso |
+| Painel Master | ✅ Concluído |
+| Cadastro Direto pelo Master | ✅ Concluído |
+| Solicitação de Acesso (fluxo público) | ✅ Concluído |
+| E-mail de Primeiro Acesso | ✅ Concluído |
+| Eventos / Palestras com Check-in Público | ✅ Concluído |
 | Testes Automatizados | 📋 Pendente |
-| Deploy | 📋 Pendente |
+| Deploy em Produção | 📋 Pendente |
 
 ---
 
-*Última atualização: Março 2026*
-```
-Encryptografia nos valores do Banco de Dados, e novas regras de seguranças 
-```
+*Última atualização: Abril 2026*

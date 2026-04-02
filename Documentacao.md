@@ -1,23 +1,23 @@
-# 📄 Documentações — Smart Attendance
+# 📄 Documentação — Smart Attendance
 
-> Todos os documentos técnicos do projeto. Para baixar, acesse o repositório e navegue até a pasta `docs/`.
+> Documentos técnicos e referências do projeto.
 
 ---
 
 ## 📥 Documentos Disponíveis
 
-| Documento | Descrição | Download |
+| Documento | Descrição | Link |
 |---|---|---|
-| 📋 Relatório de Segurança | Camadas de proteção, criptografia AES-256, headers HTTP e ameaças mitigadas | [Baixar .docx](https://github.com/AtilaAlvesRodrigues/smart-attendance/raw/PHP/docs/Relatorio_Seguranca_SmartAttendance.docx) |
-| 📁 Estrutura do Projeto | Organização de pastas e responsabilidade de cada arquivo | [Wiki · Estrutura](Estrutura) |
-| 🗄️ Banco de Dados | Diagrama ERD e descrição completa das tabelas | [Wiki · Banco de Dados](Banco-de-Dados) |
-| ⚙️ Instalação | Passo a passo para rodar o projeto localmente | [Wiki · Instalação](Instalacao) |
+| 📋 Relatório de Segurança | Camadas de proteção, AES-256, headers HTTP e ameaças mitigadas | [Baixar .docx](https://github.com/AtilaAlvesRodrigues/smart-attendance/raw/PHP/docs/Relatorio_Seguranca_SmartAttendance.docx) |
+| 🔐 Wiki — Segurança | 12 camadas de proteção detalhadas | [Wiki · Segurança](Seguranca) |
+| 📁 Wiki — Estrutura | Organização de pastas e arquivos | [Wiki · Estrutura](Estrutura) |
+| 🗄️ Wiki — Banco de Dados | Diagrama ERD e tabelas | [Wiki · Banco de Dados](Banco-de-Dados) |
+| ⚙️ Wiki — Instalação | Passo a passo local | [Wiki · Instalação](Instalacao) |
 
 ---
 
 ## 📂 Pasta `docs/` no Repositório
 
-Todos os arquivos físicos ficam em:
 ```
 smart-attendance/
 └── docs/
@@ -28,14 +28,29 @@ smart-attendance/
 
 ---
 
-## ➕ Novos documentos futuros
+## 📌 Notas Técnicas Importantes
 
-| Documento | Status |
+| Tema | Detalhe |
 |---|---|
-| 📐 Diagrama de Arquitetura | 📋 Pendente |
-| 🧪 Relatório de Testes | 📋 Pendente |
-| 🚀 Manual de Deploy | 📋 Pendente |
+| Banco de dados | **PostgreSQL 17+** (não MySQL) |
+| Framework PHP | **Laravel 12** com PHP 8.2+ |
+| Frontend | **Blade + TailwindCSS** (sem Livewire ou React) |
+| QR Code TTL | **2 horas** no cache do servidor |
+| Eventos/Palestras | Check-ins no **cache** (não em tabela) — perdidos se o servidor reiniciar antes do encerramento |
+| Primeiro acesso | Apenas **token de ativação** por e-mail — nunca senha em texto plano |
+| Perfil admin | No código: **Master** (`UsuarioMaster`) |
 
 ---
 
-*Para contribuir com documentação, abra uma [issue](https://github.com/AtilaAlvesRodrigues/smart-attendance/issues) ou envie um Pull Request.*
+## ➕ Documentos Futuros Planejados
+
+| Documento | Status |
+|---|---|
+| 📐 Diagrama de Arquitetura (C4) | 📋 Pendente |
+| 🧪 Relatório de Testes Automatizados | 📋 Pendente |
+| 🚀 Manual de Deploy em Produção | 📋 Pendente |
+| 📱 Guia de Uso para Alunos e Professores | 📋 Pendente |
+
+---
+
+*Para contribuir, abra uma [issue](https://github.com/AtilaAlvesRodrigues/smart-attendance/issues) ou envie um Pull Request.*
