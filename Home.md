@@ -31,9 +31,7 @@ O **Smart Attendance** substitui listas de chamada manuais por um processo digit
 |---|---|
 | **João Vitor Leonardi Nascimento** | Product Owner |
 | **Atila Alves Rodrigues** | Scrum Master · Dev (Front/Back) |
-| **Alex Hirth Bastos** | QA — Equipe de Testes |
 | **Matheus de Sousa Evangelista** | QA — Equipe de Testes |
-| **Pedro Cavalcanti** | Analista de Negócios |
 
 ---
 
